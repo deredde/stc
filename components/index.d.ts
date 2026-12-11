@@ -1757,13 +1757,15 @@ export declare function DonutChart({ data, format, totalLabel, size, label, lege
     label?: string;
     legend?: boolean;
 }): any;
-export declare function StackedBarChart({ categories, series, height, format, label, showTotals }: {
+export declare function StackedBarChart({ categories, series, height, format, label, showTotals, tipLabels }: {
     categories?: any;
     series?: any;
     height?: number;
     format?: (n: any, decimals?: number) => string;
     label?: string;
     showTotals?: boolean;
+    /** Etichette lunghe per il fumetto (es. «aprile 2026»), una per categoria; se mancano usa `categories`. */
+    tipLabels?: string[];
 }): any;
 export declare function ComboChart({ categories, bars, line, height, barFormat, lineFormat, lineMin, lineMax, label }: {
     categories?: any;
