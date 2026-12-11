@@ -6,4 +6,5 @@ Linee nel tempo con il confronto: periodo attuale in `viz-line` con l'area legge
 
 **Regole**
 - Il punto finale è segnato.
+- Al tocco basta un tocco singolo: il fumetto resta finché non tocchi un altro punto, senza tenere premuto.
 - Una o due serie; di più: `StackedBarChart`.

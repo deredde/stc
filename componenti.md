@@ -153,7 +153,7 @@ Tutti i 259 componenti, per gruppo, con cosa sono e le regole di `regole.md` che
 | Componente | Cos'è | Regole |
 |---|---|---|
 | [`AvatarGroup`](components/AvatarGroup/README.md) | Avatar sovrapposti di 8 con il bordo della superficie; oltre il massimo, «+N». | — |
-| [`BarChart`](components/BarChart/README.md) | Colonne a una serie: barre d'inchiostro, quella da notare in accento, griglia leggera e tooltip al passaggio. | — |
+| [`BarChart`](components/BarChart/README.md) | Colonne a una serie: barre d'inchiostro, quella da notare in accento, griglia leggera e tooltip al passaggio; al tocco basta un tocco sulla barra, e un secondo tocco lo chiude. | — |
 | [`BarList`](components/BarList/README.md) | Barre orizzontali in classifica: etichetta, barra, valore. | — |
 | [`Card`](components/Card/README.md) | Il contenitore di ciò che sta nella pagina: bianco su fondo grigio, angoli da 16, ombra appena. | — |
 | [`ClusterMap`](components/ClusterMap/README.md) | Tanti punti diventano gruppi con il numero. Toccando un gruppo la mappa si avvicina e i punti si separano. | — |

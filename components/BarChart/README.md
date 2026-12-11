@@ -1,6 +1,6 @@
 # BarChart
 
-Colonne a una serie: barre d'inchiostro, quella da notare in accento, griglia leggera e tooltip al passaggio.
+Colonne a una serie: barre d'inchiostro, quella da notare in accento, griglia leggera e tooltip al passaggio; al tocco basta un tocco sulla barra, e un secondo tocco lo chiude.
 
 **Cosa passi:** `data` (`label`, `value`, `highlight`, `note`), `height` (200), `format`, `ticks`, `label` (titolo per lo screen reader; i dati sono anche in una tabella nascosta).
 
